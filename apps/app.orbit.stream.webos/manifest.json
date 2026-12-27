@@ -1,15 +1,15 @@
 {
   "id": "app.orbit.stream.webos",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "type": "web",
   "title": "Orbit Stream TV",
   "appDescription": "Orbit Stream for LG webOS TV — نفس تطبيق Orbit Stream للتلفزيون: أفلام ومسلسلات عبر الإضافات (addon-protocol)، عربي أولًا، بتصميم زجاجي، بدون إعلانات. من TweaksDev22.",
   "iconUri": "https://raw.githubusercontent.com/TweaksDev22/lg-apps/main/apps/app.orbit.stream.webos/icon.png",
-  "sourceUrl": "https://github.com/TweaksDev22/lg-apps",
+  "sourceUrl": "https://github.com/TweaksDev22/orbit-stream-lg",
   "rootRequired": false,
-  "ipkUrl": "app.orbit.stream.webos_0.1.5_all.ipk",
+  "ipkUrl": "app.orbit.stream.webos_0.1.6_all.ipk",
   "ipkHash": {
-    "sha256": "7a4eb565a876b04a67b38f50c15f6d8ee91e06002af7910cf4b789b612427d47"
+    "sha256": "577f89f24a345851f893d01c4dbad6e0856515211f2e0ab26168662b09de987c"
   },
-  "ipkSize": 586800
+  "ipkSize": 587232
 }
